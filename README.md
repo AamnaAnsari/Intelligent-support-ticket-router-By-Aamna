@@ -2,7 +2,7 @@
 
 An AI-powered triage tool for customer support. Paste a raw customer email and your company policy, and it returns a **category, urgency score (1–5), sentiment, routing team, and a policy-grounded draft reply** as validated JSON, ready for a CRM or ticketing tool like Zendesk.
 
-**🔗 Live demo:** `<add-your-streamlit-link-here>`
+**🔗 Live demo:** `<[Project Link](https://intelligent-support-ticket-router-by-aamna.streamlit.app/)>`
 
 ---
 
