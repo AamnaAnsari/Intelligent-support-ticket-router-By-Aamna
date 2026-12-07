@@ -1,0 +1,22 @@
+# API keys & secrets (never push to GitHub)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

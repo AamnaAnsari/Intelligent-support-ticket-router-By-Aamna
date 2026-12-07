@@ -1,0 +1,6 @@
+pydantic>=2.0
+anthropic
+openai
+google-genai
+python-dotenv
+streamlit
